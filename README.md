@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Raviar Jihad Saber
 
-### 🏆 Top 1 Winner - Iraq Coding Olympiad 2026 | 🧠 AI Developer & Systems Architect | 💻 Founder at KURD-X
+### 🏆 Top 1 Winner - Iraq Coding Olympiad 2026 | 🧠 AI Developer & Systems Architect | 💻 Founder at KURD-X Aura AI & Vodkax.cc
 
 I bridge the gap between intelligent AI systems, high-level UI/UX, and low-level software performance. Recognized by Mr. Areen Barzani (Kurdistan Foundation) for digital innovation, I am dedicated to engineering scalable software ecosystems that drive real-world regional impact. 
 
